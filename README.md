@@ -1,2 +1,2 @@
-# pebble-projects
-A repository for my Pebble watch projects.
+# watchfaces-mobile-pebble
+A repository for my Pebble watchfaces.
